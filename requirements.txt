@@ -1,0 +1,4 @@
+# NumPy is only for data handling, not algorithms
+numpy
+matplotlib
+pytest
