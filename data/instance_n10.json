@@ -1,0 +1,480 @@
+{
+  "seed": 23,
+  "directed": false,
+  "depot": {
+    "id": 0,
+    "x": 0.0,
+    "y": 0.0
+  },
+  "customers": [
+    {
+      "id": 1,
+      "x": 12.746,
+      "y": 13.458,
+      "address": "22 Savanna Central Avenue",
+      "time_window": [
+        10.0,
+        14.0
+      ],
+      "weight": 8,
+      "value": 42
+    },
+    {
+      "id": 2,
+      "x": 2.761,
+      "y": -2.288,
+      "address": "136 Rue Sahara Square",
+      "time_window": [
+        15.0,
+        19.0
+      ],
+      "weight": 3,
+      "value": 16
+    },
+    {
+      "id": 3,
+      "x": -11.091,
+      "y": -9.24,
+      "address": "114 Savanna Central Avenue",
+      "time_window": [
+        10.0,
+        14.0
+      ],
+      "weight": 6,
+      "value": 48
+    },
+    {
+      "id": 4,
+      "x": -8.369,
+      "y": -1.349,
+      "address": "7 Savanna Central Avenue",
+      "time_window": [
+        11.0,
+        15.0
+      ],
+      "weight": 2,
+      "value": 10
+    },
+    {
+      "id": 5,
+      "x": -12.427,
+      "y": 6.3,
+      "address": "108 Savanna Central Avenue",
+      "time_window": [
+        9.0,
+        12.0
+      ],
+      "weight": 1,
+      "value": 41
+    },
+    {
+      "id": 6,
+      "x": 0.379,
+      "y": 7.026,
+      "address": "92 Savanna Central Avenue",
+      "time_window": [
+        12.0,
+        16.0
+      ],
+      "weight": 5,
+      "value": 42
+    },
+    {
+      "id": 7,
+      "x": -8.831,
+      "y": -13.941,
+      "address": "95 Marsh Market Avenue",
+      "time_window": [
+        13.0,
+        15.0
+      ],
+      "weight": 6,
+      "value": 23
+    },
+    {
+      "id": 8,
+      "x": -9.842,
+      "y": -8.519,
+      "address": "189 Rue Sahara Square",
+      "time_window": [
+        12.0,
+        15.0
+      ],
+      "weight": 9,
+      "value": 18
+    },
+    {
+      "id": 9,
+      "x": 1.966,
+      "y": 10.804,
+      "address": "147 Rue Sahara Square",
+      "time_window": [
+        12.0,
+        14.0
+      ],
+      "weight": 2,
+      "value": 44
+    },
+    {
+      "id": 10,
+      "x": 4.816,
+      "y": -5.568,
+      "address": "22 Rainforest District Road",
+      "time_window": [
+        9.0,
+        13.0
+      ],
+      "weight": 8,
+      "value": 20
+    }
+  ],
+  "vehicles": [
+    {
+      "id": 0,
+      "capacity": 25,
+      "max_working_hours": 8.0
+    },
+    {
+      "id": 1,
+      "capacity": 25,
+      "max_working_hours": 8.0
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "mean_travel_time": 50.05,
+      "std_dev": 4.97
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "mean_travel_time": 9.68,
+      "std_dev": 0.69
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "mean_travel_time": 38.98,
+      "std_dev": 6.31
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "mean_travel_time": 22.89,
+      "std_dev": 1.49
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "mean_travel_time": 37.62,
+      "std_dev": 4.04
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "mean_travel_time": 19.0,
+      "std_dev": 2.23
+    },
+    {
+      "from": 0,
+      "to": 7,
+      "mean_travel_time": 44.56,
+      "std_dev": 2.45
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "mean_travel_time": 35.15,
+      "std_dev": 5.08
+    },
+    {
+      "from": 0,
+      "to": 9,
+      "mean_travel_time": 29.65,
+      "std_dev": 3.23
+    },
+    {
+      "from": 0,
+      "to": 10,
+      "mean_travel_time": 19.88,
+      "std_dev": 1.48
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "mean_travel_time": 50.34,
+      "std_dev": 4.22
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "mean_travel_time": 88.87,
+      "std_dev": 4.61
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "mean_travel_time": 69.63,
+      "std_dev": 5.8
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "mean_travel_time": 70.66,
+      "std_dev": 11.38
+    },
+    {
+      "from": 1,
+      "to": 6,
+      "mean_travel_time": 37.64,
+      "std_dev": 2.2
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "mean_travel_time": 94.16,
+      "std_dev": 18.05
+    },
+    {
+      "from": 1,
+      "to": 8,
+      "mean_travel_time": 85.09,
+      "std_dev": 9.94
+    },
+    {
+      "from": 1,
+      "to": 9,
+      "mean_travel_time": 29.98,
+      "std_dev": 1.92
+    },
+    {
+      "from": 1,
+      "to": 10,
+      "mean_travel_time": 55.65,
+      "std_dev": 2.92
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "mean_travel_time": 41.85,
+      "std_dev": 7.04
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "mean_travel_time": 30.16,
+      "std_dev": 3.73
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "mean_travel_time": 47.11,
+      "std_dev": 2.62
+    },
+    {
+      "from": 2,
+      "to": 6,
+      "mean_travel_time": 25.96,
+      "std_dev": 2.33
+    },
+    {
+      "from": 2,
+      "to": 7,
+      "mean_travel_time": 44.38,
+      "std_dev": 5.87
+    },
+    {
+      "from": 2,
+      "to": 8,
+      "mean_travel_time": 37.96,
+      "std_dev": 6.2
+    },
+    {
+      "from": 2,
+      "to": 9,
+      "mean_travel_time": 35.41,
+      "std_dev": 4.21
+    },
+    {
+      "from": 2,
+      "to": 10,
+      "mean_travel_time": 10.45,
+      "std_dev": 0.99
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "mean_travel_time": 22.54,
+      "std_dev": 1.44
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "mean_travel_time": 42.11,
+      "std_dev": 5.62
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "mean_travel_time": 53.74,
+      "std_dev": 7.92
+    },
+    {
+      "from": 3,
+      "to": 7,
+      "mean_travel_time": 14.08,
+      "std_dev": 2.16
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "mean_travel_time": 3.89,
+      "std_dev": 0.52
+    },
+    {
+      "from": 3,
+      "to": 9,
+      "mean_travel_time": 64.59,
+      "std_dev": 5.54
+    },
+    {
+      "from": 3,
+      "to": 10,
+      "mean_travel_time": 44.08,
+      "std_dev": 2.87
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "mean_travel_time": 23.38,
+      "std_dev": 1.75
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "mean_travel_time": 32.7,
+      "std_dev": 1.69
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "mean_travel_time": 34.02,
+      "std_dev": 5.59
+    },
+    {
+      "from": 4,
+      "to": 8,
+      "mean_travel_time": 19.76,
+      "std_dev": 2.93
+    },
+    {
+      "from": 4,
+      "to": 9,
+      "mean_travel_time": 43.07,
+      "std_dev": 4.83
+    },
+    {
+      "from": 4,
+      "to": 10,
+      "mean_travel_time": 37.38,
+      "std_dev": 2.79
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "mean_travel_time": 34.63,
+      "std_dev": 4.94
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "mean_travel_time": 55.51,
+      "std_dev": 9.52
+    },
+    {
+      "from": 5,
+      "to": 8,
+      "mean_travel_time": 40.62,
+      "std_dev": 2.45
+    },
+    {
+      "from": 5,
+      "to": 9,
+      "mean_travel_time": 40.72,
+      "std_dev": 7.9
+    },
+    {
+      "from": 5,
+      "to": 10,
+      "mean_travel_time": 56.52,
+      "std_dev": 10.44
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "mean_travel_time": 61.83,
+      "std_dev": 10.01
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "mean_travel_time": 50.23,
+      "std_dev": 6.62
+    },
+    {
+      "from": 6,
+      "to": 9,
+      "mean_travel_time": 11.06,
+      "std_dev": 1.26
+    },
+    {
+      "from": 6,
+      "to": 10,
+      "mean_travel_time": 36.05,
+      "std_dev": 3.42
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "mean_travel_time": 14.89,
+      "std_dev": 2.67
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "mean_travel_time": 72.89,
+      "std_dev": 10.31
+    },
+    {
+      "from": 7,
+      "to": 10,
+      "mean_travel_time": 43.23,
+      "std_dev": 2.5
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "mean_travel_time": 61.14,
+      "std_dev": 5.67
+    },
+    {
+      "from": 8,
+      "to": 10,
+      "mean_travel_time": 40.37,
+      "std_dev": 2.17
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "mean_travel_time": 44.87,
+      "std_dev": 3.18
+    }
+  ],
+  "metadata": {
+    "source": "random",
+    "xy_unit": "km",
+    "time_unit": "minutes"
+  }
+}

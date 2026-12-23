@@ -48,17 +48,39 @@ Entities:
 
 ## Random Seeds
 
-- Exact instances (`n = 8, 10, 12, 15, 20`):
-- Large instances (`n = 100, 1000, 10000`):
-- Noisy addresses:
-- Randomized experiments:
+- Core synthetic instances (`instance_n5` to `instance_n10000`): `23`
+- Noisy addresses (`noisy_addresses.json`): `23`
+- Exact instances (`n = 5, 8, 10, 12, 15, 20`): complete undirected graphs
+- Sparse instances (`n = 100, 1000`): `NEIGHBORS = 4` plus a spanning tree for connectivity
+- Large instance (`n = 10000`): no edges stored (coordinates only)
+- Optional Annaba OSM instances (`annaba_n5` to `annaba_n100`, `266` named places): `23`
+- Randomized experiments (Module F): *(to be recorded)*
+
+## Units and Data Conventions
+
+- Coordinates (`x`, `y`): kilometers (`km`), depot at `(0.0, 0.0)`
+- Road edge `mean_travel_time` and `std_dev`: minutes (`min`)
+- Synthetic travel-time estimate: Euclidean distance × `1.35` (detour factor) at `30 km/h`
+- Customer `time_window` and vehicle `max_working_hours`: hours (convert to minutes when combining with edge travel times)
+- `weight`, `capacity`, `value`: integers
+
+## Optional Dataset Dependencies
+
+`osmnx` and `scikit-learn` (with `networkx` as a transitive dependency of `osmnx`) are used **only** by `shared/osm_annaba.py` to generate optional OpenStreetMap demo datasets for Annaba. They are **not** used in any algorithm module.
 
 ## Machine Specs
 
-- CPU:
-- RAM:
-- OS:
-- Python version:
+### Track A
+- CPU: 12th Gen Intel(R) Core(TM) i7-12650H
+- RAM: 16 GB (15.6 GB usable)
+- OS: Windows
+- Python version: 3.14.10
+
+### Track B
+- CPU: *(fill in)*
+- RAM: *(fill in)*
+- OS: *(fill in)*
+- Python version: *(fill in)*
 
 ## Track Split
 

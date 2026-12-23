@@ -38,9 +38,7 @@ class Vehicle:
 class RoadEdge:
     """Road network edge."""
 
-    # JSON key "from"
     from_node: int
-    # JSON key "to"
     to_node: int
     mean_travel_time: float
     std_dev: float
@@ -55,7 +53,5 @@ class Instance:
     customers: list[Customer]
     vehicles: list[Vehicle]
     edges: list[RoadEdge]
-    # Undirected by default
     directed: bool = False
-    # 0 based IDs: depot is 0, customers are 1..n
     metadata: dict[str, object] = field(default_factory=dict)

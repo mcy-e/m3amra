@@ -1,0 +1,1066 @@
+[
+  {
+    "original": "\" Al Hidaya\"",
+    "noisy": "\"\" Al Hidaya\""
+  },
+  {
+    "original": "ANNABA 5 JUILLET",
+    "noisy": "ANNAaA 5 JUILLET"
+  },
+  {
+    "original": "ANNABA EP ITINERANT 1",
+    "noisy": "ANNABA EP ITIENRlNT 1"
+  },
+  {
+    "original": "Abdellah Nouaria El-Bouni",
+    "noisy": "Abdellah Nouaria ElBuni"
+  },
+  {
+    "original": "Aeroport Annaba Rabah Bitat",
+    "noisy": "Aeroport Annaba Raabh  Bitat"
+  },
+  {
+    "original": "Algérie Poste",
+    "noisy": "Algérie Pvte"
+  },
+  {
+    "original": "Algérie Poste - Sidi Amar",
+    "noisy": "Alégrie Poste - Sidi Amar"
+  },
+  {
+    "original": "Allaoua",
+    "noisy": "Allaoouua"
+  },
+  {
+    "original": "Annaba Amirouche",
+    "noisy": "Annaaba Amiroucre"
+  },
+  {
+    "original": "Annaba Benmosttfa Benaouda",
+    "noisy": "Annaba BBenmosttf Benaouda"
+  },
+  {
+    "original": "Annaba Boukhadra",
+    "noisy": "mnbaba Boukhadra"
+  },
+  {
+    "original": "Annaba Idoukh",
+    "noisy": "Annbaa Idoukh"
+  },
+  {
+    "original": "Annaba Menadia",
+    "noisy": "Annab aMenadia"
+  },
+  {
+    "original": "Annaba Port",
+    "noisy": "nAnaba Port"
+  },
+  {
+    "original": "Annaba Rp",
+    "noisy": "nAnaa Rp"
+  },
+  {
+    "original": "Annaba Sidi Amar",
+    "noisy": "Annaab Sidi Amar"
+  },
+  {
+    "original": "Annexe de l'Institut Francais",
+    "noisy": "Annexe de l'Instituc Francis"
+  },
+  {
+    "original": "Azoun karima EP zeroual El HADJAR",
+    "noisy": "Azoun karima EP zeorual El HADJAR"
+  },
+  {
+    "original": "BEN AMAR",
+    "noisy": "BN AMRA"
+  },
+  {
+    "original": "BNP Paribas El Djazaïr",
+    "noisy": "BBNP Paribas El  Djazaïr"
+  },
+  {
+    "original": "Banque Cpa",
+    "noisy": "BanqueCpa"
+  },
+  {
+    "original": "Banque de développement local",
+    "noisy": "Banque de déveeloppement local"
+  },
+  {
+    "original": "Berka Zarga",
+    "noisy": "Berka Zarrga"
+  },
+  {
+    "original": "Berrahal",
+    "noisy": "Brerahal"
+  },
+  {
+    "original": "Boulangerie Banette",
+    "noisy": "Boulangerie Bajette"
+  },
+  {
+    "original": "Boulangerie El Qods",
+    "noisy": "Boulangeri E lQods"
+  },
+  {
+    "original": "Bouzered Hocine",
+    "noisy": "Bouzered  Hociine"
+  },
+  {
+    "original": "Bouzitoune hocine",
+    "noisy": "Boudiitoune hocine"
+  },
+  {
+    "original": "Bouzizi",
+    "noisy": "oBzuizi"
+  },
+  {
+    "original": "Bureau de Poste",
+    "noisy": "Bureaud e Poste"
+  },
+  {
+    "original": "Bureau de Poste EL-KALITOUSSA",
+    "noisy": "Bureat de Poste EL-KALITOUSSA"
+  },
+  {
+    "original": "Bureau de Poste de Bouni",
+    "noisy": "Brueau de Poste de Bouni"
+  },
+  {
+    "original": "Bureau de poste",
+    "noisy": "Bureau de pooste"
+  },
+  {
+    "original": "Bureau de poste AADL El Kantara",
+    "noisy": "Bureau de opste AADL El Kantara"
+  },
+  {
+    "original": "CEM",
+    "noisy": "EM"
+  },
+  {
+    "original": "CEM 19 mars 1962",
+    "noisy": "CEM 19 mmarss 1962"
+  },
+  {
+    "original": "CEM Aban Ramdane (Collège)",
+    "noisy": "CmM Aban Ramddane (Collège)"
+  },
+  {
+    "original": "CEM Babou Mhamed Cherif",
+    "noisy": "CEEM Babou Mhabed Cherif"
+  },
+  {
+    "original": "CEM Ben Boulaid",
+    "noisy": "CEM B nBoulaid"
+  },
+  {
+    "original": "CEM Ben Nadir Mohamed",
+    "noisy": "tEM Bgn Nadir Mohamed"
+  },
+  {
+    "original": "CEM Brari Lekhmissi",
+    "noisy": "CEM Brari Leihmissi"
+  },
+  {
+    "original": "CEM Emir Abdelkader",
+    "noisy": "CEr Eir Abdelkader"
+  },
+  {
+    "original": "CEM Guellal Hocine",
+    "noisy": "CEM Guellla Hocine"
+  },
+  {
+    "original": "CEM Ibn Sina Berrahal",
+    "noisy": "CEM Ibn Sinaa Berrahal"
+  },
+  {
+    "original": "CEM Mendjah Salah Ben Moussa",
+    "noisy": "CEM Menja hSalah Ben Moussa"
+  },
+  {
+    "original": "CEM SAADOUN Achour",
+    "noisy": "CEM SAADOUUN Achour"
+  },
+  {
+    "original": "CEM Senasni Aïssa",
+    "noisy": "CuM Senasni Aïssa"
+  },
+  {
+    "original": "CEM Zaghed el amri kharaza",
+    "noisy": "CEM Zahged el amri kharaza"
+  },
+  {
+    "original": "CEM hdjar eddis 2",
+    "noisy": "CEM hdja reddis 2"
+  },
+  {
+    "original": "CNEP-Banque",
+    "noisy": "NzEP-Banque"
+  },
+  {
+    "original": "Cem Ahmed Bey",
+    "noisy": "cem Ahmeed Bey"
+  },
+  {
+    "original": "Cem Aissat Idir",
+    "noisy": "Cem  Aissat Idir"
+  },
+  {
+    "original": "Cem Amir Khaled",
+    "noisy": "Cem Amir Khalde"
+  },
+  {
+    "original": "Cem Cheikh Tahar",
+    "noisy": "Cem Cheih Tahar"
+  },
+  {
+    "original": "Cem El Moukaouama",
+    "noisy": "CemlEl Moukaouama"
+  },
+  {
+    "original": "Cem Imam Muslim",
+    "noisy": "Cem Imam Muilm"
+  },
+  {
+    "original": "Cem Larza",
+    "noisy": "Cm Lara"
+  },
+  {
+    "original": "Cem Mohamed Belouizdad",
+    "noisy": "Cem ohamed Belouizdad"
+  },
+  {
+    "original": "Cem Salah Eddine El Ayoubi",
+    "noisy": "Cem Salahh Eddine El Ayoubi"
+  },
+  {
+    "original": "Cem le Pont Blanc",
+    "noisy": "Cem le Pont Bzanc"
+  },
+  {
+    "original": "Centre Commercial Domar El Hadjar",
+    "noisy": "Center Commercial Domar El Hadjar"
+  },
+  {
+    "original": "Centre Commercial El Hadjar",
+    "noisy": "Centre Commeciial El Hadjar"
+  },
+  {
+    "original": "Centre Sanitaire",
+    "noisy": "Centre Sanntaire"
+  },
+  {
+    "original": "Centre de la toxicomanie",
+    "noisy": "Centre del a tolicomanie"
+  },
+  {
+    "original": "Centre de santé Hadjar Eddis",
+    "noisy": "Cenrte de santé Hadjar Eddis"
+  },
+  {
+    "original": "Centre de santé Hadjar Ediss",
+    "noisy": "Centre de santé Hadajr Ediss"
+  },
+  {
+    "original": "Chabbia",
+    "noisy": "Cbbia"
+  },
+  {
+    "original": "Chu Ibn Rochd",
+    "noisy": "Chu In Rockd"
+  },
+  {
+    "original": "Cite Rym",
+    "noisy": "Cte Rkm"
+  },
+  {
+    "original": "Cite des Martyres",
+    "noisy": "Ce des Martyres"
+  },
+  {
+    "original": "Cité universitaire femmes",
+    "noisy": "Cité nuiversitaire femmmes"
+  },
+  {
+    "original": "Cité universitaire garçons",
+    "noisy": "Cité universitairetgarçns"
+  },
+  {
+    "original": "Cité universitaire homme",
+    "noisy": "Cité universitaire hmome"
+  },
+  {
+    "original": "Clinique - Sidi Amar",
+    "noisy": "CClinique - Sii Amar"
+  },
+  {
+    "original": "Clinique Abou Marwan",
+    "noisy": "CliniqueAbou Marwan"
+  },
+  {
+    "original": "Clinique Bellevue",
+    "noisy": "Clinique  Bellevue"
+  },
+  {
+    "original": "Clinique El Alia",
+    "noisy": "Ciniqe El Alia"
+  },
+  {
+    "original": "Clinique El Dzaier",
+    "noisy": "CliniqueEl Dzaier"
+  },
+  {
+    "original": "Clinique El Farabi",
+    "noisy": "Clinique l Farabi"
+  },
+  {
+    "original": "Clinique Ibn Nafis",
+    "noisy": "Cinique Ibn Nafis"
+  },
+  {
+    "original": "Clinique Orl Oranger",
+    "noisy": "Clinique Orl Orangre"
+  },
+  {
+    "original": "Clinique Saint-Cloud",
+    "noisy": "Clnique aSint-Cloud"
+  },
+  {
+    "original": "Clinique Seybouse",
+    "noisy": "Cinique Seybouse"
+  },
+  {
+    "original": "Crédit populaire d'Algérie",
+    "noisy": "Crédit populaire d'Algqrie"
+  },
+  {
+    "original": "Derradji Redjem",
+    "noisy": "Derradji Redjme"
+  },
+  {
+    "original": "Dispensaire de santé",
+    "noisy": "hispensair ede santé"
+  },
+  {
+    "original": "Djawaher Family",
+    "noisy": "Djawaherr Family"
+  },
+  {
+    "original": "Djawaher Shop",
+    "noisy": "Djawher Shhop"
+  },
+  {
+    "original": "Draa Rich",
+    "noisy": "rDaa Rich"
+  },
+  {
+    "original": "E.P.S.P EL BOUNI",
+    "noisy": "E.P.S.P E LBOUI"
+  },
+  {
+    "original": "EHS Seraïdi",
+    "noisy": "EHS Searïdi"
+  },
+  {
+    "original": "EPSP El Hadjar Atoui Saleh",
+    "noisy": "EPSP El Hadjar Aoui Saleh"
+  },
+  {
+    "original": "EPSP Fadila SAADANE",
+    "noisy": "EPPSPFadila SAADANE"
+  },
+  {
+    "original": "Ecole 1er novembre 1954",
+    "noisy": "Ecole 1er noevmre 1954"
+  },
+  {
+    "original": "Ecole Aban Ramdane (primaire)",
+    "noisy": "Ecola Aban Ramdaneg(primaire)"
+  },
+  {
+    "original": "Ecole Beausejour Garçon",
+    "noisy": "Ecole Beausejour carçon"
+  },
+  {
+    "original": "Ecole Boumachta Amer",
+    "noisy": "Ecle Boumahta Amer"
+  },
+  {
+    "original": "Ecole CEM Les Frênes",
+    "noisy": "Ecole ECMLes Frênes"
+  },
+  {
+    "original": "Ecole Fatma Nsoumer",
+    "noisy": "Ecel Fatma Nsoumer"
+  },
+  {
+    "original": "Ecole Lechtabi Abdelouhab",
+    "noisy": "Ecole Leechtabi Abdeoluhab"
+  },
+  {
+    "original": "Ecole Primaire",
+    "noisy": "Ecoole Primaiire"
+  },
+  {
+    "original": "Ecole Primaire 24 Février 1956",
+    "noisy": "Ecole Primaire 2  Février 1956"
+  },
+  {
+    "original": "Ecole Primaire Frikh Abdelhamid",
+    "noisy": "Ecole Primaire Frikj Abdelhmid"
+  },
+  {
+    "original": "Ecole Primaire Larbi Tebessi",
+    "noisy": "EEcole Primaire Larbi Tebessi"
+  },
+  {
+    "original": "Ecole Primaire Les Crêtes (El Kimam)",
+    "noisy": "Ecole Primaire Les Crêes (El Kimam)"
+  },
+  {
+    "original": "Ecole Primaire Rachrache Ahmed",
+    "noisy": "Ecol ePrimaire Rachrache Ahmed"
+  },
+  {
+    "original": "Ecole Privé Al Idrissi Le Petit Prince",
+    "noisy": "Eiole Privé Al Idrissi Le Petit Prince"
+  },
+  {
+    "original": "Ecole Salah Belaid",
+    "noisy": "Ecole SilahB elaid"
+  },
+  {
+    "original": "Ecole Supérieure des Sciences de Gestion",
+    "noisy": "Ecole Supérieure des Sciences  de Gestion"
+  },
+  {
+    "original": "Ecole moyenne GOUASMI Bachir",
+    "noisy": "Ecole moyenne GOUASMIB achir"
+  },
+  {
+    "original": "Ecole primaire 24 Février 1956",
+    "noisy": "Ecole primaire 24 Février 9156"
+  },
+  {
+    "original": "Ecole primaire BOUHDJILA Ammar",
+    "noisy": "Ecole primaire BBOUHDJILA Ammar"
+  },
+  {
+    "original": "Ecole primaire Boukhadra",
+    "noisy": "Ecole primaire Boukhadrra"
+  },
+  {
+    "original": "Ecole primaire Colonel Amirouche",
+    "noisy": "Ecolep rimaire Colonel Amirouche"
+  },
+  {
+    "original": "Ecole primaire DJIMILI Brahim",
+    "noisy": "Ecole primaire DnIMILI Brahim"
+  },
+  {
+    "original": "Ecole primaire FELFLI Nouar",
+    "noisy": "Ecole primaire FELFL INouar"
+  },
+  {
+    "original": "Ecole primaire el amir abdelkader",
+    "noisy": "Ecole primaire el amir abdelakder"
+  },
+  {
+    "original": "El Bouni",
+    "noisy": "lE Bouin"
+  },
+  {
+    "original": "El Bouni Didouche Mourad",
+    "noisy": "El Bouni Dioduche Murad"
+  },
+  {
+    "original": "El Bouni Lalaligue",
+    "noisy": "ElB ouni Lalabigue"
+  },
+  {
+    "original": "El Hadjar",
+    "noisy": "El Hjar"
+  },
+  {
+    "original": "El Hadjar Fadila Saadane",
+    "noisy": "El Hadjar Fadill Saadane"
+  },
+  {
+    "original": "El Moukaouama",
+    "noisy": "EEl Moukauama"
+  },
+  {
+    "original": "Ems Annaba",
+    "noisy": "mEs Annaba"
+  },
+  {
+    "original": "Essarouel",
+    "noisy": "Essaarouel"
+  },
+  {
+    "original": "Faculté de Médecine",
+    "noisy": "Facultéd e Médecine"
+  },
+  {
+    "original": "Faculté de Sciences de l'Ingeniorat",
+    "noisy": "Faculté te Sciences ae l'Ingeniorat"
+  },
+  {
+    "original": "Foire El Bouni (ex Galerie El Bouni)",
+    "noisy": "Foire El Bouni (ex GalerieE l Bouni)"
+  },
+  {
+    "original": "Grand poste Annaba",
+    "noisy": "Grrand poske Annaba"
+  },
+  {
+    "original": "Gulf Bank",
+    "noisy": "ulfBank"
+  },
+  {
+    "original": "Hafid",
+    "noisy": "afd"
+  },
+  {
+    "original": "Hdjar Diss",
+    "noisy": "Hdjar Dinss"
+  },
+  {
+    "original": "Hopital d'El-hadjar",
+    "noisy": "Hopital d''El-hadcar"
+  },
+  {
+    "original": "Hôpital",
+    "noisy": "HHôôpital"
+  },
+  {
+    "original": "Hôpital Dorban Annaba",
+    "noisy": "Hôpital Dorrban  Annaba"
+  },
+  {
+    "original": "Hôpital Frantz Fanon",
+    "noisy": "Hôfital Frantz Fanon"
+  },
+  {
+    "original": "Hôpital Ibn Rochd",
+    "noisy": "Hôpital Ibnn Rochd"
+  },
+  {
+    "original": "Hôpital Ibn Sina (ex Caroubier)",
+    "noisy": "Hôpital Ibn Sina ((ex Caroubier)"
+  },
+  {
+    "original": "Hôpital Pediatrique Sainte Thérèse",
+    "noisy": "Hôppital Pediatrique Sainte Thérèse"
+  },
+  {
+    "original": "Hôpital de El Bouni",
+    "noisy": "Hôpital de El Bouni"
+  },
+  {
+    "original": "Hôpital ophtalmologique",
+    "noisy": "Hôpitalo phtalmologique"
+  },
+  {
+    "original": "Hôpital psychiatrique Aboubaker Errazi",
+    "noisy": "Hôpital psychiatriique Aboubaker Errazi"
+  },
+  {
+    "original": "Institut de Formation Professionnelle du 8 Mai 1945",
+    "noisy": "Institut de Frmation Professionneelle du 8 Mai 1945"
+  },
+  {
+    "original": "Jawaher Mall",
+    "noisy": "aawaher Mall"
+  },
+  {
+    "original": "Jawaher Shop",
+    "noisy": "JawaherShap"
+  },
+  {
+    "original": "KHERAZA CITE 1ER MAI",
+    "noisy": "KHERAZA CITTEE 1ER MAI"
+  },
+  {
+    "original": "Kalitoussa",
+    "noisy": "Kaitoussa"
+  },
+  {
+    "original": "Kheraza",
+    "noisy": "Khreaza"
+  },
+  {
+    "original": "Kouadri Ouassim Kouba",
+    "noisy": "Kouadri Ouassim Klua"
+  },
+  {
+    "original": "La Poste Menadia",
+    "noisy": "La Posste Menadia"
+  },
+  {
+    "original": "La poste cité Rym",
+    "noisy": "La paste cit éRym"
+  },
+  {
+    "original": "Labed Pharm",
+    "noisy": "Labed harm"
+  },
+  {
+    "original": "Le Petit Prince",
+    "noisy": "Le PtitpPrince"
+  },
+  {
+    "original": "Les Moulins Seybouse",
+    "noisy": "LesM oulins Seybouse"
+  },
+  {
+    "original": "Lycée",
+    "noisy": "Lcve"
+  },
+  {
+    "original": "Lycée 18 février",
+    "noisy": "Lycée 1 8ffévrier"
+  },
+  {
+    "original": "Lycée 8 Mai 1945",
+    "noisy": "Lyccée 8 Mai 1945"
+  },
+  {
+    "original": "Lycée Abdelmalek Bendjedid",
+    "noisy": "Lycé Abdelmalek Bendjedid"
+  },
+  {
+    "original": "Lycée Ahmed Bouzbid",
+    "noisy": "yLcée Ahmed Bouzbid"
+  },
+  {
+    "original": "Lycée Amara Laaskri",
+    "noisy": "Lycé eAmara Laaskri"
+  },
+  {
+    "original": "Lycée Boumarouane",
+    "noisy": "Lycée  Bumarouane"
+  },
+  {
+    "original": "Lycée Boutaba Bachir",
+    "noisy": "LLycée Boutaba Bnchir"
+  },
+  {
+    "original": "Lycée Colonel Hassini Mohamed",
+    "noisy": "Lycée Colnel Hazsini Mohamed"
+  },
+  {
+    "original": "Lycée Djlamda Med",
+    "noisy": "Lycée Djlammda Med"
+  },
+  {
+    "original": "Lycée GOURI Brahim",
+    "noisy": "Lycée GOUnI Bahim"
+  },
+  {
+    "original": "Lycée Gouri Younes",
+    "noisy": "Lcyée Gouri Younes"
+  },
+  {
+    "original": "Lycée Hdjar Edis 2",
+    "noisy": "Lycée Hdjar Ediis 2"
+  },
+  {
+    "original": "Lycée Ibn Khaldoun",
+    "noisy": "ycée Ibn Khaldoun"
+  },
+  {
+    "original": "Lycée Larbi Ben M'Hidi",
+    "noisy": "Lycée Larbi Be nM'kidi"
+  },
+  {
+    "original": "Lycée Mahdi Salah",
+    "noisy": "Lyéec Mahdi Salah"
+  },
+  {
+    "original": "Lycée Mbarek El Mili",
+    "noisy": "Lycée Mbsrek El Mpli"
+  },
+  {
+    "original": "Lycée Mohamed Aouachria",
+    "noisy": "Lycée Moamed Aouachria"
+  },
+  {
+    "original": "Lycée Moussaoui Messaoud",
+    "noisy": "LycéeMoussaoui Messaoud"
+  },
+  {
+    "original": "Lycée Pierre et Marie Curie",
+    "noisy": "Lycée Pierre ev Marie CCurie"
+  },
+  {
+    "original": "Lycée Rabeh Sedrati",
+    "noisy": "Lyycée Rageh Sedrati"
+  },
+  {
+    "original": "Lycée Saint-Augustin",
+    "noisy": "Lycéee Saint-Augustin"
+  },
+  {
+    "original": "Lycée Sidi Salem",
+    "noisy": "LycéewSidiqSalem"
+  },
+  {
+    "original": "Lycée Tahri Ali",
+    "noisy": "Lycée Tshri nli"
+  },
+  {
+    "original": "Lycée Technique",
+    "noisy": "Lycée Teemhnique"
+  },
+  {
+    "original": "Lycée Zentar Slimane",
+    "noisy": "Lycéee Zentar Slimane"
+  },
+  {
+    "original": "Lycée Zighout Youcef",
+    "noisy": "Lycée Zighout Yucef"
+  },
+  {
+    "original": "Mahdar",
+    "noisy": "Mahhdar"
+  },
+  {
+    "original": "Marché Bouzaaroura",
+    "noisy": "Marché Bouzaarourra"
+  },
+  {
+    "original": "Marché El Hattab",
+    "noisy": "aMrché El Hattab"
+  },
+  {
+    "original": "Marché des fruits et légumes",
+    "noisy": "Maqché des fruis et légumes"
+  },
+  {
+    "original": "Mchentel Saliha",
+    "noisy": "McehntelS aliha"
+  },
+  {
+    "original": "Merzoug Amar",
+    "noisy": "Merzog Amar"
+  },
+  {
+    "original": "Natixis Algérie",
+    "noisy": "Natixis Algéire"
+  },
+  {
+    "original": "Niveau Marché",
+    "noisy": "xiveauzMarché"
+  },
+  {
+    "original": "Otmani",
+    "noisy": "Otmmani"
+  },
+  {
+    "original": "Oued Kouba",
+    "noisy": "Ouedd Kouuba"
+  },
+  {
+    "original": "Oued Nil",
+    "noisy": "OuedcNil"
+  },
+  {
+    "original": "Oued Zied",
+    "noisy": "OuediZed"
+  },
+  {
+    "original": "Ouichaoua",
+    "noisy": "Ouicaoua"
+  },
+  {
+    "original": "PCH Pharmacie centrale des hôpitaux",
+    "noisy": "PCH Pharmacie centrale es hôpitaux"
+  },
+  {
+    "original": "Pc",
+    "noisy": "PcP"
+  },
+  {
+    "original": "Pharmacie - Sidi Amar",
+    "noisy": "Pharmacie - Sidi Amar"
+  },
+  {
+    "original": "Pharmacie 8487",
+    "noisy": "Pie  8487"
+  },
+  {
+    "original": "Pharmacie Amara Sara",
+    "noisy": "Phie AmaraS ara"
+  },
+  {
+    "original": "Pharmacie Bateh",
+    "noisy": "Pie Baxeh"
+  },
+  {
+    "original": "Pharmacie Belhouchet",
+    "noisy": "Phne Belhoouchet"
+  },
+  {
+    "original": "Pharmacie Bentaria",
+    "noisy": "Phei Bnetaria"
+  },
+  {
+    "original": "Pharmacie Bentrad.a",
+    "noisy": "Phei Bnetrad.a"
+  },
+  {
+    "original": "Pharmacie Bouchdeq Cherif",
+    "noisy": "Phie Bouchdeq Chreif"
+  },
+  {
+    "original": "Pharmacie Boulahbal",
+    "noisy": "Phi Boulahbal"
+  },
+  {
+    "original": "Pharmacie Cheribi",
+    "noisy": "Phie Cherbbii"
+  },
+  {
+    "original": "Pharmacie Hafiane Saliha",
+    "noisy": "Phie Hafianne Salyha"
+  },
+  {
+    "original": "Pharmacie Halisse",
+    "noisy": "Phie Haysise"
+  },
+  {
+    "original": "Pharmacie Hazem Abdelkader",
+    "noisy": "Phie Hazem bAelkader"
+  },
+  {
+    "original": "Pharmacie Khebbeb N.",
+    "noisy": "PPhie Khebbeb N."
+  },
+  {
+    "original": "Pharmacie Lamri",
+    "noisy": "Phie Laamri"
+  },
+  {
+    "original": "Pharmacie Myriam Bouri",
+    "noisy": "Phie Myria mBori"
+  },
+  {
+    "original": "Pharmacie TRIDI",
+    "noisy": "PPie TRIDI"
+  },
+  {
+    "original": "Pharmacie Zakaria",
+    "noisy": "Phei Zakraia"
+  },
+  {
+    "original": "Pharmacie bouzitoune hocine",
+    "noisy": "Phie bouzituone hocine"
+  },
+  {
+    "original": "Plaine Ouest",
+    "noisy": "Plaiae Ouest"
+  },
+  {
+    "original": "Polyclinique 5 juillet",
+    "noisy": "Polyclinique 5 juiillet"
+  },
+  {
+    "original": "Polyclinique Bouzid Cherif",
+    "noisy": "Polyclinique Boouid Cherif"
+  },
+  {
+    "original": "Polyclinique El Kalitoussa",
+    "noisy": "zoyclinique El Kalitoussa"
+  },
+  {
+    "original": "Poste Oued El Aneb",
+    "noisy": "Poste Oued  El Aneb"
+  },
+  {
+    "original": "Primaire",
+    "noisy": "Primmaiire"
+  },
+  {
+    "original": "Primaire Bahi Amar",
+    "noisy": "PrimaireqBahi Amar"
+  },
+  {
+    "original": "Primaire Laajal Hmaili",
+    "noisy": "Primaire LaajalHmaili"
+  },
+  {
+    "original": "Primaire Merzak Larbi",
+    "noisy": "Primair eMerzak Lirbi"
+  },
+  {
+    "original": "Primaire cité 580 Logts",
+    "noisy": "Primairre cité 580 Loogts"
+  },
+  {
+    "original": "Seraidi",
+    "noisy": "Seradii"
+  },
+  {
+    "original": "Seybouss",
+    "noisy": "Seybbouss"
+  },
+  {
+    "original": "Sidi Achour",
+    "noisy": "Sidi cAhoru"
+  },
+  {
+    "original": "Sidi Salem",
+    "noisy": "Sidi Sslem"
+  },
+  {
+    "original": "Sidi Salem El Bahri",
+    "noisy": "Sidi Salem EltBahri"
+  },
+  {
+    "original": "Société Générale Algérie",
+    "noisy": "Société Générale lgérie"
+  },
+  {
+    "original": "Souk El Fellah",
+    "noisy": "Sruk El Fellah"
+  },
+  {
+    "original": "Superat Baraka",
+    "noisy": "Supeat haraka"
+  },
+  {
+    "original": "Supérette El Amazone",
+    "noisy": "Supérette El Amnzone"
+  },
+  {
+    "original": "Supérette El Massara",
+    "noisy": "uSpérette El Maasara"
+  },
+  {
+    "original": "Technicum Ahmed Reda Houhou",
+    "noisy": "Techniicum Ahmed Reeda Houhou"
+  },
+  {
+    "original": "Treff 3000",
+    "noisy": "Trfef 3000"
+  },
+  {
+    "original": "Truts bank",
+    "noisy": "rTust bank"
+  },
+  {
+    "original": "Universite El Bouni",
+    "noisy": "Univerrsite El Bouni"
+  },
+  {
+    "original": "Universite Sidi Amar",
+    "noisy": "Uaiv. Sidi Amkr"
+  },
+  {
+    "original": "University Poste",
+    "noisy": "Uuiversity Poste"
+  },
+  {
+    "original": "Université Badji Mokhtar - Pole Abdelhamid Ben Badis",
+    "noisy": "Université Badji Mokhtar - Pole Abdenhamid Ben Badis"
+  },
+  {
+    "original": "Université Badji Mokhtar Faculté des séances",
+    "noisy": "Université Badji Mokhar Faculté des ésances"
+  },
+  {
+    "original": "Université de Badji Mokhtar - Pole Ahmed El-Bouni",
+    "noisy": "Unisersité de Badjji Mokhtar - Pole Ahmed El-Bouni"
+  },
+  {
+    "original": "Viva Mall",
+    "noisy": "Vqa Mall"
+  },
+  {
+    "original": "clinique bni mhafer",
+    "noisy": "cliniquebni mhafer"
+  },
+  {
+    "original": "college seraidi",
+    "noisy": "college teraiddi"
+  },
+  {
+    "original": "ecole primaire",
+    "noisy": "fcole prmaire"
+  },
+  {
+    "original": "École Moyen Max Marchand",
+    "noisy": "École Mooenn Max Marchand"
+  },
+  {
+    "original": "École centrale de technologie et d'informatique",
+    "noisy": "École cbntrale de technologie et d'informatique"
+  },
+  {
+    "original": "École primaire Abbas Moussa",
+    "noisy": "Écol primaire Abbas Moussa"
+  },
+  {
+    "original": "École primaire Amirat Hocine",
+    "noisy": "École primaaire Amiratt Hocine"
+  },
+  {
+    "original": "École primaire Aïcha",
+    "noisy": "École primare Aïcha"
+  },
+  {
+    "original": "École primaire Djabri Amar",
+    "noisy": "Éccole primaire Djabri Amar"
+  },
+  {
+    "original": "École primaire El Bassair",
+    "noisy": "École pimiare El Bassair"
+  },
+  {
+    "original": "École primaire Hadjoudj Mohamed",
+    "noisy": "École primaire Hadjoudj Mohkmed"
+  },
+  {
+    "original": "École primaire Kablouti Ammar",
+    "noisy": "École primaire KKablouti Ammar"
+  },
+  {
+    "original": "École primaire Khalfa Ali",
+    "noisy": "ÉÉcole primaire Khalfa Ali"
+  },
+  {
+    "original": "École primaire Labaal Abdessalem",
+    "noisy": "Écoleprimaire Labaal Abdessalem"
+  },
+  {
+    "original": "École primaire Maansri Djamila",
+    "noisy": "École przmaire Maansri Djamila"
+  },
+  {
+    "original": "École primaire Saou Cherif",
+    "noisy": "École prrimaire Saou Cherrif"
+  },
+  {
+    "original": "École primaire Shaybi Arbi",
+    "noisy": "École primaire Shaybi rAbi"
+  },
+  {
+    "original": "École primaire Souaïcia Messaoud",
+    "noisy": "École primaire Souaïcia eMssaoud"
+  },
+  {
+    "original": "École primaire Youcefi El Hedba",
+    "noisy": "École primairre Ybucefi El Hedba"
+  },
+  {
+    "original": "École primaire Zouar Salah",
+    "noisy": "École prrimaire Zouar Salah"
+  },
+  {
+    "original": "École élémentaire",
+    "noisy": "École éléentaaire"
+  }
+]
