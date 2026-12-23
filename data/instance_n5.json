@@ -1,0 +1,175 @@
+{
+  "seed": 23,
+  "directed": false,
+  "depot": {
+    "id": 0,
+    "x": 0.0,
+    "y": 0.0
+  },
+  "customers": [
+    {
+      "id": 1,
+      "x": 12.746,
+      "y": 13.458,
+      "address": "22 Savanna Central Avenue",
+      "time_window": [
+        14.0,
+        17.0
+      ],
+      "weight": 1,
+      "value": 18
+    },
+    {
+      "id": 2,
+      "x": 2.761,
+      "y": -2.288,
+      "address": "136 Rue Sahara Square",
+      "time_window": [
+        8.0,
+        12.0
+      ],
+      "weight": 6,
+      "value": 47
+    },
+    {
+      "id": 3,
+      "x": -11.091,
+      "y": -9.24,
+      "address": "114 Savanna Central Avenue",
+      "time_window": [
+        10.0,
+        14.0
+      ],
+      "weight": 4,
+      "value": 28
+    },
+    {
+      "id": 4,
+      "x": -8.369,
+      "y": -1.349,
+      "address": "7 Savanna Central Avenue",
+      "time_window": [
+        13.0,
+        17.0
+      ],
+      "weight": 5,
+      "value": 47
+    },
+    {
+      "id": 5,
+      "x": -12.427,
+      "y": 6.3,
+      "address": "108 Savanna Central Avenue",
+      "time_window": [
+        13.0,
+        17.0
+      ],
+      "weight": 2,
+      "value": 35
+    }
+  ],
+  "vehicles": [
+    {
+      "id": 0,
+      "capacity": 25,
+      "max_working_hours": 8.0
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "mean_travel_time": 50.05,
+      "std_dev": 3.84
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "mean_travel_time": 9.68,
+      "std_dev": 1.19
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "mean_travel_time": 38.98,
+      "std_dev": 6.58
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "mean_travel_time": 22.89,
+      "std_dev": 3.46
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "mean_travel_time": 37.62,
+      "std_dev": 2.8
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "mean_travel_time": 50.34,
+      "std_dev": 8.55
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "mean_travel_time": 88.87,
+      "std_dev": 11.56
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "mean_travel_time": 69.63,
+      "std_dev": 10.51
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "mean_travel_time": 70.66,
+      "std_dev": 9.05
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "mean_travel_time": 41.85,
+      "std_dev": 5.75
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "mean_travel_time": 30.16,
+      "std_dev": 1.88
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "mean_travel_time": 47.11,
+      "std_dev": 5.37
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "mean_travel_time": 22.54,
+      "std_dev": 3.05
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "mean_travel_time": 42.11,
+      "std_dev": 8.04
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "mean_travel_time": 23.38,
+      "std_dev": 2.15
+    }
+  ],
+  "metadata": {
+    "source": "random",
+    "xy_unit": "km",
+    "time_unit": "minutes"
+  }
+}

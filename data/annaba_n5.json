@@ -1,0 +1,180 @@
+{
+  "seed": 23,
+  "directed": false,
+  "depot": {
+    "id": 0,
+    "x": 0.0,
+    "y": 0.0
+  },
+  "customers": [
+    {
+      "id": 1,
+      "x": 0.062,
+      "y": 2.418,
+      "address": "Kouadri Ouassim Kouba",
+      "time_window": [
+        14.0,
+        18.0
+      ],
+      "weight": 6,
+      "value": 13
+    },
+    {
+      "id": 2,
+      "x": -29.262,
+      "y": -9.365,
+      "address": "CEM Guellal Hocine",
+      "time_window": [
+        11.0,
+        14.0
+      ],
+      "weight": 8,
+      "value": 5
+    },
+    {
+      "id": 3,
+      "x": -0.697,
+      "y": 0.169,
+      "address": "Annaba Amirouche",
+      "time_window": [
+        11.0,
+        15.0
+      ],
+      "weight": 8,
+      "value": 6
+    },
+    {
+      "id": 4,
+      "x": -4.161,
+      "y": -1.95,
+      "address": "Lycée Abdelmalek Bendjedid",
+      "time_window": [
+        9.0,
+        11.0
+      ],
+      "weight": 8,
+      "value": 31
+    },
+    {
+      "id": 5,
+      "x": -4.231,
+      "y": -1.765,
+      "address": "Polyclinique 5 juillet",
+      "time_window": [
+        8.0,
+        12.0
+      ],
+      "weight": 7,
+      "value": 27
+    }
+  ],
+  "vehicles": [
+    {
+      "id": 0,
+      "capacity": 25,
+      "max_working_hours": 8.0
+    },
+    {
+      "id": 1,
+      "capacity": 25,
+      "max_working_hours": 8.0
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "mean_travel_time": 5.25,
+      "std_dev": 0.92
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "mean_travel_time": 44.38,
+      "std_dev": 5.48
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "mean_travel_time": 2.73,
+      "std_dev": 0.3
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "mean_travel_time": 10.72,
+      "std_dev": 1.48
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "mean_travel_time": 10.1,
+      "std_dev": 1.22
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "mean_travel_time": 48.26,
+      "std_dev": 6.01
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "mean_travel_time": 6.16,
+      "std_dev": 1.05
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "mean_travel_time": 12.97,
+      "std_dev": 2.02
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "mean_travel_time": 12.35,
+      "std_dev": 2.25
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "mean_travel_time": 44.37,
+      "std_dev": 8.53
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "mean_travel_time": 41.8,
+      "std_dev": 5.45
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "mean_travel_time": 41.17,
+      "std_dev": 7.93
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "mean_travel_time": 9.81,
+      "std_dev": 1.54
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "mean_travel_time": 9.18,
+      "std_dev": 1.64
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "mean_travel_time": 0.62,
+      "std_dev": 0.08
+    }
+  ],
+  "metadata": {
+    "source": "OpenStreetMap contributors",
+    "xy_unit": "km",
+    "time_unit": "minutes"
+  }
+}

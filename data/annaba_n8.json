@@ -1,0 +1,342 @@
+{
+  "seed": 23,
+  "directed": false,
+  "depot": {
+    "id": 0,
+    "x": 0.0,
+    "y": 0.0
+  },
+  "customers": [
+    {
+      "id": 1,
+      "x": 0.062,
+      "y": 2.418,
+      "address": "Kouadri Ouassim Kouba",
+      "time_window": [
+        11.0,
+        14.0
+      ],
+      "weight": 8,
+      "value": 5
+    },
+    {
+      "id": 2,
+      "x": -29.262,
+      "y": -9.365,
+      "address": "CEM Guellal Hocine",
+      "time_window": [
+        11.0,
+        15.0
+      ],
+      "weight": 8,
+      "value": 6
+    },
+    {
+      "id": 3,
+      "x": -0.697,
+      "y": 0.169,
+      "address": "Annaba Amirouche",
+      "time_window": [
+        9.0,
+        11.0
+      ],
+      "weight": 8,
+      "value": 31
+    },
+    {
+      "id": 4,
+      "x": -4.161,
+      "y": -1.95,
+      "address": "Lycée Abdelmalek Bendjedid",
+      "time_window": [
+        8.0,
+        12.0
+      ],
+      "weight": 7,
+      "value": 27
+    },
+    {
+      "id": 5,
+      "x": -4.231,
+      "y": -1.765,
+      "address": "Polyclinique 5 juillet",
+      "time_window": [
+        8.0,
+        10.0
+      ],
+      "weight": 1,
+      "value": 42
+    },
+    {
+      "id": 6,
+      "x": -0.743,
+      "y": -4.811,
+      "address": "PCH Pharmacie centrale des hôpitaux",
+      "time_window": [
+        13.0,
+        17.0
+      ],
+      "weight": 3,
+      "value": 44
+    },
+    {
+      "id": 7,
+      "x": -0.521,
+      "y": -0.422,
+      "address": "Marché El Hattab",
+      "time_window": [
+        11.0,
+        15.0
+      ],
+      "weight": 6,
+      "value": 41
+    },
+    {
+      "id": 8,
+      "x": -6.834,
+      "y": -5.598,
+      "address": "Chabbia",
+      "time_window": [
+        13.0,
+        17.0
+      ],
+      "weight": 5,
+      "value": 47
+    }
+  ],
+  "vehicles": [
+    {
+      "id": 0,
+      "capacity": 25,
+      "max_working_hours": 8.0
+    },
+    {
+      "id": 1,
+      "capacity": 25,
+      "max_working_hours": 8.0
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "mean_travel_time": 5.25,
+      "std_dev": 1.01
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "mean_travel_time": 44.38,
+      "std_dev": 6.95
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "mean_travel_time": 2.73,
+      "std_dev": 0.49
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "mean_travel_time": 10.72,
+      "std_dev": 1.3
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "mean_travel_time": 10.1,
+      "std_dev": 1.5
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "mean_travel_time": 9.07,
+      "std_dev": 1.6
+    },
+    {
+      "from": 0,
+      "to": 7,
+      "mean_travel_time": 2.15,
+      "std_dev": 0.36
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "mean_travel_time": 17.22,
+      "std_dev": 2.06
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "mean_travel_time": 48.26,
+      "std_dev": 8.54
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "mean_travel_time": 6.16,
+      "std_dev": 0.94
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "mean_travel_time": 12.97,
+      "std_dev": 2.15
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "mean_travel_time": 12.35,
+      "std_dev": 1.87
+    },
+    {
+      "from": 1,
+      "to": 6,
+      "mean_travel_time": 12.96,
+      "std_dev": 2.04
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "mean_travel_time": 6.31,
+      "std_dev": 0.71
+    },
+    {
+      "from": 1,
+      "to": 8,
+      "mean_travel_time": 21.09,
+      "std_dev": 3.02
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "mean_travel_time": 44.37,
+      "std_dev": 6.93
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "mean_travel_time": 41.8,
+      "std_dev": 7.92
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "mean_travel_time": 41.17,
+      "std_dev": 5.36
+    },
+    {
+      "from": 2,
+      "to": 6,
+      "mean_travel_time": 44.67,
+      "std_dev": 7.06
+    },
+    {
+      "from": 2,
+      "to": 7,
+      "mean_travel_time": 42.67,
+      "std_dev": 4.9
+    },
+    {
+      "from": 2,
+      "to": 8,
+      "mean_travel_time": 38.03,
+      "std_dev": 7.07
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "mean_travel_time": 9.81,
+      "std_dev": 1.51
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "mean_travel_time": 9.18,
+      "std_dev": 1.7
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "mean_travel_time": 10.61,
+      "std_dev": 1.55
+    },
+    {
+      "from": 3,
+      "to": 7,
+      "mean_travel_time": 1.69,
+      "std_dev": 0.21
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "mean_travel_time": 17.2,
+      "std_dev": 2.04
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "mean_travel_time": 0.62,
+      "std_dev": 0.1
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "mean_travel_time": 12.4,
+      "std_dev": 1.43
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "mean_travel_time": 9.46,
+      "std_dev": 1.67
+    },
+    {
+      "from": 4,
+      "to": 8,
+      "mean_travel_time": 14.63,
+      "std_dev": 2.18
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "mean_travel_time": 11.77,
+      "std_dev": 1.58
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "mean_travel_time": 8.84,
+      "std_dev": 1.04
+    },
+    {
+      "from": 5,
+      "to": 8,
+      "mean_travel_time": 14.0,
+      "std_dev": 2.41
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "mean_travel_time": 8.91,
+      "std_dev": 1.02
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "mean_travel_time": 17.5,
+      "std_dev": 2.44
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "mean_travel_time": 15.5,
+      "std_dev": 2.26
+    }
+  ],
+  "metadata": {
+    "source": "OpenStreetMap contributors",
+    "xy_unit": "km",
+    "time_unit": "minutes"
+  }
+}
