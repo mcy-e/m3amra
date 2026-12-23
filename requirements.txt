@@ -2,3 +2,5 @@
 numpy
 matplotlib
 pytest
+osmnx
+scikit-learn
