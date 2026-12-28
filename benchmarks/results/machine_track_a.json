@@ -1,0 +1,8 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "logical_cpus": 16,
+  "ram_bytes": null,
+  "python": "3.14.10",
+  "recorded_at": "2026-12-28T23:23:35.070889+01:00"
+}

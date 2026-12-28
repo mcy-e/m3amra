@@ -20,6 +20,9 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from benchmarks import helpers
+from module_a.closest_pair import closest_pair_bruteforce, closest_pair_dc
+from module_a.inversions import count_inversions
+from module_a.sorting import merge_sort, quick_sort
 
 
 #! Experiment Registry
@@ -50,7 +53,72 @@ class Experiment:
     same_input: bool = False
 
 
-EXPERIMENTS: list[Experiment] = []
+def _make_points(n: int, rng: Any) -> tuple:
+    return ([(rng.uniform(-15.0, 15.0), rng.uniform(-15.0, 15.0)) for _ in range(n)],)
+
+
+def _make_numbers(n: int, rng: Any) -> tuple:
+    return ([rng.random() for _ in range(n)],)
+
+
+EXPERIMENTS: list[Experiment] = [
+    Experiment(
+        group="module_a_closest_pair",
+        algorithm="closest_pair_bruteforce",
+        sizes=(100, 250, 500, 1000),
+        make_input=_make_points,
+        run=closest_pair_bruteforce,
+        metrics=lambda res: res[1],
+    ),
+    Experiment(
+        group="module_a_closest_pair",
+        algorithm="closest_pair_dc",
+        sizes=(100, 250, 500, 1000, 5000, 10000),
+        make_input=_make_points,
+        run=closest_pair_dc,
+        metrics=lambda res: res[1],
+    ),
+    Experiment(
+        group="module_a_sorting",
+        algorithm="merge_sort_t0",
+        sizes=(1000, 5000, 10000, 50000),
+        make_input=_make_numbers,
+        run=lambda items: merge_sort(items, threshold=0),
+        metrics=lambda res: res[1],
+    ),
+    Experiment(
+        group="module_a_sorting",
+        algorithm="merge_sort_t16",
+        sizes=(1000, 5000, 10000, 50000),
+        make_input=_make_numbers,
+        run=lambda items: merge_sort(items, threshold=16),
+        metrics=lambda res: res[1],
+    ),
+    Experiment(
+        group="module_a_sorting",
+        algorithm="quick_sort_t0",
+        sizes=(1000, 5000, 10000, 50000),
+        make_input=_make_numbers,
+        run=lambda items: quick_sort(items, threshold=0),
+        metrics=lambda res: res[1],
+    ),
+    Experiment(
+        group="module_a_sorting",
+        algorithm="quick_sort_t16",
+        sizes=(1000, 5000, 10000, 50000),
+        make_input=_make_numbers,
+        run=lambda items: quick_sort(items, threshold=16),
+        metrics=lambda res: res[1],
+    ),
+    Experiment(
+        group="module_a_sorting",
+        algorithm="count_inversions",
+        sizes=(1000, 5000, 10000, 50000),
+        make_input=_make_numbers,
+        run=count_inversions,
+        metrics=lambda res: res[1],
+    ),
+]
 
 
 #? Harness Self-Check
@@ -231,8 +299,8 @@ def report(group: str, rows: list[dict], results_dir: Path, figures_dir: Path) -
             plot(series, f"{name}_{kind}.png", title=f"{group}: runtime ({kind})", **labels)
         )
 
-    largest = max(r["n"] for r in rows)
     first = rows[0]["algorithm"]
+    largest = max(r["n"] for r in rows if r["algorithm"] == first)
     paths.append(
         helpers.plot_histogram(
             [
@@ -271,7 +339,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
 
-    experiments = EXPERIMENTS + (_demo_experiments() if args.demo else [])
+    experiments = _demo_experiments() if args.demo else EXPERIMENTS
     if not experiments:
         print("No experiments registered. Use --demo to check the harness.")
         return 0
