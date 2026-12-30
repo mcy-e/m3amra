@@ -23,6 +23,9 @@ from benchmarks import helpers
 from module_a.closest_pair import closest_pair_bruteforce, closest_pair_dc
 from module_a.inversions import count_inversions
 from module_a.sorting import merge_sort, quick_sort
+from module_b.fractional_knapsack import fractional_knapsack
+from module_b.interval_scheduling import interval_scheduling
+from module_b.mst import mst_kruskal, mst_prim
 from module_c.held_karp import held_karp_tsp
 from module_c.shortest_paths import dijkstra_all_pairs, floyd_warshall
 
@@ -92,6 +95,27 @@ def _make_dist_matrix(n: int, rng: Any) -> tuple:
             matrix[i][j] = d
             matrix[j][i] = d
     return (matrix,)
+
+
+def _make_intervals(n: int, rng: Any) -> tuple:
+    intervals = []
+    for _ in range(n):
+        s = rng.randint(0, 10 * n)
+        intervals.append((s, s + rng.randint(1, 50)))
+    return (intervals,)
+
+
+def _make_knapsack(n: int, rng: Any) -> tuple:
+    weights = [rng.randint(1, 50) for _ in range(n)]
+    values = [rng.randint(1, 100) for _ in range(n)]
+    return (weights, values, 10 * n)
+
+
+def _make_mst_graph(n: int, rng: Any) -> tuple:
+    edges = [(i, rng.randrange(i), rng.random()) for i in range(1, n)]
+    for _ in range(3 * n):
+        edges.append((rng.randrange(n), rng.randrange(n), rng.random()))
+    return (n, edges)
 
 
 EXPERIMENTS: list[Experiment] = [
@@ -189,6 +213,38 @@ EXPERIMENTS: list[Experiment] = [
         sizes=(6, 8, 10, 12, 14),
         make_input=_make_dist_matrix,
         run=held_karp_tsp,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_b_greedy",
+        algorithm="interval_scheduling",
+        sizes=(100, 500, 1000, 5000),
+        make_input=_make_intervals,
+        run=interval_scheduling,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_b_greedy",
+        algorithm="fractional_knapsack",
+        sizes=(100, 500, 1000, 5000),
+        make_input=_make_knapsack,
+        run=fractional_knapsack,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_b_mst",
+        algorithm="mst_kruskal",
+        sizes=(100, 500, 1000, 2000),
+        make_input=_make_mst_graph,
+        run=mst_kruskal,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_b_mst",
+        algorithm="mst_prim",
+        sizes=(100, 500, 1000, 2000),
+        make_input=_make_mst_graph,
+        run=mst_prim,
         metrics=_extract_metrics,
     ),
 ]
