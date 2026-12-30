@@ -23,6 +23,8 @@ from benchmarks import helpers
 from module_a.closest_pair import closest_pair_bruteforce, closest_pair_dc
 from module_a.inversions import count_inversions
 from module_a.sorting import merge_sort, quick_sort
+from module_c.held_karp import held_karp_tsp
+from module_c.shortest_paths import dijkstra_all_pairs, floyd_warshall
 
 
 #! Experiment Registry
@@ -59,6 +61,37 @@ def _make_points(n: int, rng: Any) -> tuple:
 
 def _make_numbers(n: int, rng: Any) -> tuple:
     return ([rng.random() for _ in range(n)],)
+
+
+def _make_sparse_graph(n: int, rng: Any) -> tuple:
+    edges = [(i, (i + 1) % n, round(rng.uniform(1.0, 20.0), 2)) for i in range(n)]
+    for _ in range(2 * n):
+        u, v = rng.randrange(n), rng.randrange(n)
+        if u != v:
+            edges.append((u, v, round(rng.uniform(1.0, 20.0), 2)))
+    return (n, edges, False)
+
+
+def _make_dense_graph(n: int, rng: Any) -> tuple:
+    edges = [
+        (i, j, round(rng.uniform(1.0, 20.0), 2))
+        for i in range(n)
+        for j in range(i + 1, n)
+    ]
+    return (n, edges, False)
+
+
+def _extract_metrics(res: tuple[Any, dict[str, Any]]) -> dict[str, Any]:
+    reserved = {"algorithm", "group", "n", "trial", "seed", "execution_time_s"}
+    return {k: v for k, v in res[1].items() if k not in reserved}
+def _make_dist_matrix(n: int, rng: Any) -> tuple:
+    matrix = [[0.0] * n for _ in range(n)]
+    for i in range(n):
+        for j in range(i + 1, n):
+            d = round(rng.uniform(1.0, 50.0), 2)
+            matrix[i][j] = d
+            matrix[j][i] = d
+    return (matrix,)
 
 
 EXPERIMENTS: list[Experiment] = [
@@ -117,6 +150,46 @@ EXPERIMENTS: list[Experiment] = [
         make_input=_make_numbers,
         run=count_inversions,
         metrics=lambda res: res[1],
+    ),
+    Experiment(
+        group="module_c_shortest_paths_sparse",
+        algorithm="floyd_warshall",
+        sizes=(20, 40, 80, 120),
+        make_input=_make_sparse_graph,
+        run=floyd_warshall,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_c_shortest_paths_sparse",
+        algorithm="dijkstra_all_pairs",
+        sizes=(20, 40, 80, 120),
+        make_input=_make_sparse_graph,
+        run=dijkstra_all_pairs,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_c_shortest_paths_dense",
+        algorithm="floyd_warshall",
+        sizes=(20, 40, 80, 120),
+        make_input=_make_dense_graph,
+        run=floyd_warshall,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_c_shortest_paths_dense",
+        algorithm="dijkstra_all_pairs",
+        sizes=(20, 40, 80, 120),
+        make_input=_make_dense_graph,
+        run=dijkstra_all_pairs,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_c_held_karp",
+        algorithm="held_karp_tsp",
+        sizes=(6, 8, 10, 12, 14),
+        make_input=_make_dist_matrix,
+        run=held_karp_tsp,
+        metrics=_extract_metrics,
     ),
 ]
 
@@ -331,6 +404,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=main.__doc__)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--demo", action="store_true", help="run the self-check")
+    parser.add_argument("--group", action="append", help="filter to specific experiment group(s)")
     parser.add_argument(
         "--output",
         type=Path,
@@ -339,7 +413,13 @@ def main(argv: Sequence[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
 
-    experiments = _demo_experiments() if args.demo else EXPERIMENTS
+    if args.demo:
+        experiments = _demo_experiments()
+    elif args.group:
+        allowed = set(args.group)
+        experiments = [e for e in EXPERIMENTS if e.group in allowed]
+    else:
+        experiments = EXPERIMENTS
     if not experiments:
         print("No experiments registered. Use --demo to check the harness.")
         return 0
