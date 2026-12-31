@@ -28,6 +28,8 @@ from module_b.interval_scheduling import interval_scheduling
 from module_b.mst import mst_kruskal, mst_prim
 from module_c.held_karp import held_karp_tsp
 from module_c.shortest_paths import dijkstra_all_pairs, floyd_warshall
+from module_e.tsp_1tree import tsp_bb_1tree
+from module_e.tsp_rcm import tsp_bb_rcm
 
 
 #! Experiment Registry
@@ -245,6 +247,54 @@ EXPERIMENTS: list[Experiment] = [
         sizes=(100, 500, 1000, 2000),
         make_input=_make_mst_graph,
         run=mst_prim,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_e_tsp",
+        algorithm="tsp_bb_rcm",
+        sizes=(6, 8, 10, 12),
+        make_input=_make_dist_matrix,
+        run=tsp_bb_rcm,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_e_tsp",
+        algorithm="tsp_bb_1tree",
+        sizes=(6, 8, 10, 12),
+        make_input=_make_dist_matrix,
+        run=tsp_bb_1tree,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_e_tsp",
+        algorithm="held_karp_tsp",
+        sizes=(6, 8, 10, 12),
+        make_input=_make_dist_matrix,
+        run=held_karp_tsp,
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_e_strategies",
+        algorithm="rcm_best_first",
+        sizes=(5, 7, 9),
+        make_input=_make_dist_matrix,
+        run=lambda m: tsp_bb_rcm(m, strategy="best_first"),
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_e_strategies",
+        algorithm="rcm_dfs",
+        sizes=(5, 7, 9),
+        make_input=_make_dist_matrix,
+        run=lambda m: tsp_bb_rcm(m, strategy="dfs"),
+        metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_e_strategies",
+        algorithm="rcm_bfs",
+        sizes=(5, 7, 9),
+        make_input=_make_dist_matrix,
+        run=lambda m: tsp_bb_rcm(m, strategy="bfs"),
         metrics=_extract_metrics,
     ),
 ]
