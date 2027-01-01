@@ -9,6 +9,7 @@ import argparse
 import json
 import os
 import platform
+import random
 import sys
 from dataclasses import dataclass
 from datetime import datetime
@@ -30,6 +31,8 @@ from module_c.held_karp import held_karp_tsp
 from module_c.shortest_paths import dijkstra_all_pairs, floyd_warshall
 from module_e.tsp_1tree import tsp_bb_1tree
 from module_e.tsp_rcm import tsp_bb_rcm
+from module_f.las_vegas import randomized_closest_pair, randomized_quicksort
+from module_f.tsp_heuristics import tsp_random_restarts, tsp_simulated_annealing
 
 
 #! Experiment Registry
@@ -296,6 +299,44 @@ EXPERIMENTS: list[Experiment] = [
         make_input=_make_dist_matrix,
         run=lambda m: tsp_bb_rcm(m, strategy="bfs"),
         metrics=_extract_metrics,
+    ),
+    Experiment(
+        group="module_f_las_vegas",
+        algorithm="randomized_quicksort",
+        sizes=(500,),
+        make_input=_make_numbers,
+        run=lambda items: randomized_quicksort(items, seed=random.randrange(10**9)),
+        metrics=_extract_metrics,
+        repeats=1000,
+        same_input=True,
+    ),
+    Experiment(
+        group="module_f_las_vegas",
+        algorithm="randomized_closest_pair",
+        sizes=(200,),
+        make_input=_make_points,
+        run=lambda pts: randomized_closest_pair(pts, seed=random.randrange(10**9)),
+        metrics=_extract_metrics,
+        repeats=1000,
+        same_input=True,
+    ),
+    Experiment(
+        group="module_f_tsp_heuristics",
+        algorithm="tsp_random_restarts",
+        sizes=(8, 12, 16, 20),
+        make_input=_make_dist_matrix,
+        run=lambda m: tsp_random_restarts(m, num_restarts=10, seed=random.randrange(10**9)),
+        metrics=_extract_metrics,
+        repeats=30,
+    ),
+    Experiment(
+        group="module_f_tsp_heuristics",
+        algorithm="tsp_simulated_annealing",
+        sizes=(8, 12, 16, 20),
+        make_input=_make_dist_matrix,
+        run=lambda m: tsp_simulated_annealing(m, seed=random.randrange(10**9)),
+        metrics=_extract_metrics,
+        repeats=30,
     ),
 ]
 
